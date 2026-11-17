@@ -19,7 +19,7 @@ CleanApp merupakan platform yang menjembatani semua orang dapat berkontribusi un
 1. Clone repository ini dengan perintah
 
 ```git
-git clone https://github.com/bloomingbug/clean-app.git
+git clone https://github.com/pocongngesottt/clean-app.git
 ```
 
 2. Masuk ke direktori aplikasi dengan perintah
